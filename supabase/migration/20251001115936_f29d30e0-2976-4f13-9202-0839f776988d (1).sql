@@ -1,0 +1,9 @@
+-- MAGIC WORLD: Enhanced Products Table
+ALTER TABLE public.products
+ADD COLUMN rarity TEXT DEFAULT 'common',
+ADD COLUMN magic_type TEXT DEFAULT 'none',
+ADD COLUMN power_level INTEGER DEFAULT 0,
+ADD COLUMN tags TEXT[] DEFAULT '{}',
+ADD COLUMN mana_cost INTEGER DEFAULT 0,
+ADD COLUMN is_spell BOOLEAN DEFAULT false,
+ADD COLUMN stock INTEGER DEFAULT 1;

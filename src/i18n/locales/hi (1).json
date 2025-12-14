@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "होम",
+    "shop": "दुकान",
+    "cart": "कार्ट",
+    "profile": "प्रोफ़ाइल",
+    "settings": "सेटिंग्स",
+    "logout": "लॉग आउट"
+  },
+  "auth": {
+    "login": "लॉग इन",
+    "signup": "खाता बनाएँ",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "forgot_password": "पासवर्ड भूल गए?",
+    "continue": "जारी रखें",
+    "welcome_back": "वापसी पर आपका स्वागत है!"
+  },
+  "home": {
+    "welcome": "मैजिकवर्ल्ड में आपका स्वागत है",
+    "discover_products": "सबसे अच्छे उत्पाद खोजें",
+    "shop_now": "अभी खरीदें"
+  },
+  "product": {
+    "details": "उत्पाद विवरण",
+    "add_to_cart": "कार्ट में डालें",
+    "description": "विवरण",
+    "price": "कीमत"
+  },
+  "cart": {
+    "your_cart": "आपकी कार्ट",
+    "empty": "आपकी कार्ट खाली है",
+    "checkout": "चेकआउट",
+    "total": "कुल"
+  },
+  "checkout": {
+    "title": "चेकआउट",
+    "confirm_order": "ऑर्डर की पुष्टि करें",
+    "order_summary": "ऑर्डर सारांश",
+    "payment_method": "भुगतान विधि"
+  },
+  "profile": {
+    "your_profile": "आपकी प्रोफ़ाइल",
+    "edit_profile": "प्रोफ़ाइल संपादित करें",
+    "orders": "आपके ऑर्डर"
+  },
+  "errors": {
+    "network": "नेटवर्क त्रुटि",
+    "required_field": "यह फ़ील्ड आवश्यक है",
+    "unknown": "अज्ञात त्रुटि"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "yes": "हाँ",
+    "no": "नहीं"
+  }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magicworld.com/sitemap.xml 

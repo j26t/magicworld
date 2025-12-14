@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "الصفحة الرئيسية",
+    "shop": "المتجر",
+    "cart": "عربة التسوق",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "forgot_password": "نسيت كلمة المرور؟",
+    "continue": "متابعة",
+    "welcome_back": "مرحباً بعودتك!"
+  },
+  "home": {
+    "welcome": "مرحباً بك في ماجيك وورلد",
+    "discover_products": "اكتشف أفضل المنتجات",
+    "shop_now": "تسوق الآن"
+  },
+  "product": {
+    "details": "تفاصيل المنتج",
+    "add_to_cart": "إضافة إلى العربة",
+    "description": "الوصف",
+    "price": "السعر"
+  },
+  "cart": {
+    "your_cart": "عربة التسوق الخاصة بك",
+    "empty": "عربة التسوق فارغة",
+    "checkout": "إتمام الشراء",
+    "total": "الإجمالي"
+  },
+  "checkout": {
+    "title": "إتمام الشراء",
+    "confirm_order": "تأكيد الطلب",
+    "order_summary": "ملخص الطلب",
+    "payment_method": "طريقة الدفع"
+  },
+  "profile": {
+    "your_profile": "ملفك الشخصي",
+    "edit_profile": "تعديل الملف",
+    "orders": "طلباتك"
+  },
+  "errors": {
+    "network": "خطأ في الاتصال بالشبكة",
+    "required_field": "هذا الحقل مطلوب",
+    "unknown": "حدث خطأ غير معروف"
+  },
+  "common": {
+    "loading": "جارٍ التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "yes": "نعم",
+    "no": "لا"
+  }
+}

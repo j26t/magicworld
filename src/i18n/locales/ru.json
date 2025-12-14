@@ -1,0 +1,59 @@
+{
+    "nav": {
+        "home": "Главная",
+        "shop": "Магазин",
+        "cart": "Корзина",
+        "profile": "Профиль",
+        "settings": "Настройки",
+        "logout": "Выйти"
+    },
+    "auth": {
+        "login": "Войти",
+        "signup": "Создать аккаунт",
+        "email": "Email",
+        "password": "Пароль",
+        "forgot_password": "Забыли пароль?",
+        "continue": "Продолжить",
+        "welcome_back": "Добро пожаловать!"
+    },
+    "home": {
+        "welcome": "Добро пожаловать в MagicWorld",
+        "discover_products": "Откройте лучшие товары",
+        "shop_now": "Купить сейчас"
+    },
+    "product": {
+        "details": "Информация о товаре",
+        "add_to_cart": "Добавить в корзину",
+        "description": "Описание",
+        "price": "Цена"
+    },
+    "cart": {
+        "your_cart": "Ваша корзина",
+        "empty": "Корзина пуста",
+        "checkout": "Оформить заказ",
+        "total": "Итого"
+    },
+    "checkout": {
+        "title": "Оформление заказа",
+        "confirm_order": "Подтвердить заказ",
+        "order_summary": "Сводка заказа",
+        "payment_method": "Способ оплаты"
+    },
+    "profile": {
+        "your_profile": "Ваш профиль",
+        "edit_profile": "Редактировать профиль",
+        "orders": "Ваши заказы"
+    },
+    "errors": {
+        "network": "Ошибка сети",
+        "required_field": "Обязательное поле",
+        "unknown": "Неизвестная ошибка"
+    },
+    "common": {
+        "loading": "Загрузка...",
+        "save": "Сохранить",
+        "cancel": "Отмена",
+        "yes": "Да",
+        "no": "Нет"
+    }
+}

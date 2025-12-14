@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "首页",
+    "shop": "商店",
+    "cart": "购物车",
+    "profile": "个人资料",
+    "settings": "设置",
+    "logout": "退出登录"
+  },
+  "auth": {
+    "login": "登录",
+    "signup": "注册",
+    "email": "邮箱",
+    "password": "密码",
+    "forgot_password": "忘记密码？",
+    "continue": "继续",
+    "welcome_back": "欢迎回来！"
+  },
+  "home": {
+    "welcome": "欢迎来到 MagicWorld",
+    "discover_products": "发现最好的产品",
+    "shop_now": "立即购买"
+  },
+  "product": {
+    "details": "产品详情",
+    "add_to_cart": "加入购物车",
+    "description": "描述",
+    "price": "价格"
+  },
+  "cart": {
+    "your_cart": "你的购物车",
+    "empty": "购物车为空",
+    "checkout": "结账",
+    "total": "总计"
+  },
+  "checkout": {
+    "title": "结账",
+    "confirm_order": "确认订单",
+    "order_summary": "订单摘要",
+    "payment_method": "支付方式"
+  },
+  "profile": {
+    "your_profile": "你的资料",
+    "edit_profile": "编辑资料",
+    "orders": "你的订单"
+  },
+  "errors": {
+    "network": "网络错误",
+    "required_field": "必填项",
+    "unknown": "未知错误"
+  },
+  "common": {
+    "loading": "加载中...",
+    "save": "保存",
+    "cancel": "取消",
+    "yes": "是",
+    "no": "否"
+  }
+}

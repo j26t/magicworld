@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "cart": "Panier",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "logout": "Déconnexion"
+  },
+  "auth": {
+    "login": "Connexion",
+    "signup": "Créer un compte",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "forgot_password": "Mot de passe oublié ?",
+    "continue": "Continuer",
+    "welcome_back": "Bon retour parmi nous !"
+  },
+  "home": {
+    "welcome": "Bienvenue à MagicWorld",
+    "discover_products": "Découvrez nos meilleurs produits",
+    "shop_now": "Acheter maintenant"
+  },
+  "product": {
+    "details": "Détails du produit",
+    "add_to_cart": "Ajouter au panier",
+    "description": "Description",
+    "price": "Prix"
+  },
+  "cart": {
+    "your_cart": "Votre panier",
+    "empty": "Votre panier est vide",
+    "checkout": "Passer à la caisse",
+    "total": "Total"
+  },
+  "checkout": {
+    "title": "Paiement",
+    "confirm_order": "Confirmer la commande",
+    "order_summary": "Récapitulatif de la commande",
+    "payment_method": "Méthode de paiement"
+  },
+  "profile": {
+    "your_profile": "Votre profil",
+    "edit_profile": "Modifier le profil",
+    "orders": "Vos commandes"
+  },
+  "errors": {
+    "network": "Erreur réseau",
+    "required_field": "Ce champ est requis",
+    "unknown": "Erreur inconnue"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "yes": "Oui",
+    "no": "Non"
+  }
+}
